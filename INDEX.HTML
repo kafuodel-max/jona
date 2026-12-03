@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheptul Market | Community Marketplace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="main-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Cheptul<span>Market</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#message">Message</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1. HTML STRUCTURE -->
+<section id="home" class="home-section">
+  <div class="home-content">
+    <h1 class="pop-title">Welcome to Cheptul Market</h1>
+    <p>Your vibrant local hub for fresh farm produce, grains, livestock, household goods, and daily community trade.</p>
+    <div class="home-actions">
+      <a href="#services" class="btn btn-gold">Our Services</a>
+      <a href="#message" class="btn btn-outline">Send a Message</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CSS STYLING & ANIMATIONS -->
+<style>
+  .home-section {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #1b2a1e; /* Deep earthy background to make colors pop */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+  }
+
+  .home-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  /* Animated Heading */
+  .pop-title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    display: inline-block;
+    /* Runs the color-shift and pop animation continuously */
+    animation: popAndColor 6s infinite ease-in-out;
+  }
+
+  @keyframes popAndColor {
+    0% {
+      color: #FFD700; /* Vibrant Gold */
+      transform: scale(1);
+      text-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+    }
+    25% {
+      color: #4ADE80; /* Fresh Produce Green */
+      transform: scale(1.06); /* Pops forward */
+      text-shadow: 0 6px 20px rgba(74, 222, 128, 0.5);
+    }
+    50% {
+      color: #FF8C42; /* Warm Harvest Orange */
+      transform: scale(1);
+      text-shadow: 0 4px 15px rgba(255, 140, 66, 0.4);
+    }
+    75% {
+      color: #38BDF8; /* Bright Sky Blue */
+      transform: scale(1.06); /* Pops forward */
+      text-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+    }
+    100% {
+      color: #FFD700; /* Back to Gold */
+      transform: scale(1);
+      text-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+    }
+  }
+
+  .home-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #e2e8f0;
+  }
+
+  /* Buttons */
+  .home-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: transform 0.2s, background-color 0.3s;
+  }
+
+  .btn:hover {
+    transform: translateY(-3px);
+  }
+
+  .btn-gold {
+    background-color: #FFD700;
+    color: #1b2a1e;
+  }
+
+  .btn-gold:hover {
+    background-color: #e6c200;
+  }
+
+  .btn-outline {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+  }
+
+  .btn-outline:hover {
+    background-color: #ffffff;
+    color: #1b2a1e;
+  }
+
+  /* Responsive text size for mobile phones */
+  @media (max-width: 600px) {
+    .pop-title {
+      font-size: 2.2rem;
+    }
+  }
+</style>
+
+  <!-- 2. ABOUT SECTION -->
+  <!-- 1. HTML STRUCTURE -->
+<section id="about" class="about-section">
+  <div class="section-container">
+    <div class="section-header">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-title">About Cheptul Market</h2>
+      <div class="title-underline"></div>
+    </div>
+
+    <div class="about-grid">
+      <!-- Image Column -->
+      <div class="about-image">
+        <img src="photo 5.jfif" alt="Cheptul Market Stalls" />
+        <div class="image-badge">Community Driven</div>
+      </div>
+
+      <!-- Details Column -->
+      <div class="about-details">
+        <h3>Serving Our Local Farmers &amp; Shoppers</h3>
+        <p>
+          Cheptul Market brings together hardworking local farmers, traders, and families in a clean, accessible, and bustling marketplace.
+        </p>
+        <p>
+          From freshly harvested vegetables and fruits to dry cereals and everyday essentials, our vendors offer quality products at fair, honest prices.
+        </p>
+
+        <!-- Highlight Stats -->
+        <div class="about-stats">
+          <div class="stat-card">
+            <strong>Fresh Daily</strong>
+            <span>Direct From Local Farms</span>
+          </div>
+          <div class="stat-card">
+            <strong>200+ Vendors</strong>
+            <span>Trusted Community Traders</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CSS STYLING -->
+<style>
+  .about-section {
+    padding: 80px 20px;
+    background-color: #f8faf8; /* Soft off-white background to contrast with the dark hero */
+    font-family: Arial, sans-serif;
+    color: #2d3748;
+  }
+
+  .section-container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  /* Centered Section Header */
+  .section-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .section-tag {
+    display: inline-block;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2f855a;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+    color: #1b2a1e;
+    margin: 0;
+    font-weight: 800;
+  }
+
+  .title-underline {
+    width: 60px;
+    height: 4px;
+    background-color: #FFD700;
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+
+  /* Two-Column Grid Layout */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+
+  /* Image Styling */
+  .about-image {
+    position: relative;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(27, 42, 30, 0.15);
+  }
+
+  .about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .about-image:hover img {
+    transform: scale(1.02);
+  }
+
+  .image-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: #1b2a1e;
+    color: #FFD700;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Text Details Styling */
+  .about-details h3 {
+    font-size: 1.75rem;
+    color: #1b2a1e;
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.3;
+  }
+
+  .about-details p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 16px;
+  }
+
+  /* Stats Cards */
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  .stat-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #2f855a;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .stat-card strong {
+    display: block;
+    font-size: 1.35rem;
+    color: #1b2a1e;
+    margin-bottom: 4px;
+  }
+
+  .stat-card span {
+    font-size: 0.9rem;
+    color: #718096;
+  }
+
+  /* Responsive Design for Tablets & Phones */
+  @media (max-width: 850px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+
+    .about-image img {
+      height: 320px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .about-stats {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+  <!-- 3. SERVICES SECTION -->
+  <section id="services" class="services-section">
+    <div class="section-container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">🥬</span>
+          <h3>Fresh Farm Produce</h3>
+          <p>Organic green vegetables, tomatoes, potatoes, bananas, and seasonal fruits brought fresh every morning.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🌾</span>
+          <h3>Grains & Cereals</h3>
+          <p>Retail and wholesale maize, beans, millet, sorghum, and dried foods weighed accurately for every budget.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏪</span>
+          <h3>Market Stall Leasing</h3>
+          <p>Clean, sheltered, and secure trading spaces available for daily and regular market vendors.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🚚</span>
+          <h3>Bulk & School Supply</h3>
+          <p>Organized bulk produce sourcing and local transport coordination for schools, hotels, and events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY SECTION -->
+ <!-- 1. HTML STRUCTURE -->
+<section id="gallery" class="gallery-section">
+  <div class="section-container">
+    <h2 class="section-title">Market Gallery</h2>
+
+    <div class="slideshow-container">
+      <!-- Slide 1 -->
+      <div class="gallery-slide fade">
+        <img src="photo 1.jpg" alt="Fresh Vegetables" />
+        <p class="gallery-caption">Farm-Fresh Vegetables</p>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="gallery-slide fade">
+        <img src="photo 2.jfif" alt="Assorted Fruits" />
+        <p class="gallery-caption">Sweet Seasonal Fruits</p>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="gallery-slide fade">
+        <img src="photo 3.jfif" alt="Dry Grains" />
+        <p class="gallery-caption">Dry Grains</p>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="gallery-slide fade">
+        <img src="beans.jfif" alt="Dry Grains" />
+        <p class="gallery-caption">Quality Grains</p>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="gallery-slide fade">
+        <img src="photo 4.jfif" alt="Dry Grains" />
+        <p class="gallery-caption">Trusted Source</p>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="gallery-slide fade">
+        <img src="photo 5.jfif" alt="Dry Grains" />
+        <p class="gallery-caption">Top Quality</p>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="gallery-slide fade">
+        <img src="market 2.jfif" alt="Market Day" />
+        <p class="gallery-caption">Vibrant Market Day</p>
+      </div>
+
+      <!-- Next and Previous Buttons -->
+      <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <!-- Dots / Indicators -->
+    <div class="dots-container">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+      <span class="dot" onclick="currentSlide(4)"></span>
+      <span class="dot" onclick="currentSlide(5)"></span>
+      <span class="dot" onclick="currentSlide(6)"></span>
+      <span class="dot" onclick="currentSlide(7)"></span>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CSS STYLING -->
+<style>
+  .gallery-section {
+    padding: 40px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+
+  .section-title {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #333;
+  }
+
+  .slideshow-container {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background-color: #000;
+  }
+
+  .gallery-slide {
+    display: none;
+    position: relative;
+  }
+
+  .gallery-slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .gallery-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 1.1rem;
+    box-sizing: border-box;
+  }
+
+  /* Previous & Next Buttons */
+  .prev-btn, .next-btn {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    transition: background-color 0.3s;
+    user-select: none;
+  }
+
+  .prev-btn {
+    left: 0;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .next-btn {
+    right: 0;
+    border-radius: 5px 0 0 5px;
+  }
+
+  .prev-btn:hover, .next-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+  /* Dots */
+  .dots-container {
+    margin-top: 15px;
+  }
+
+  .dot {
+    cursor: pointer;
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s;
+  }
+
+  .dot.active, .dot:hover {
+    background-color: #333;
+  }
+
+  /* Fade Animation */
+  .fade {
+    animation: fadeEffect 0.6s;
+  }
+
+  @keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+  }
+</style>
+
+<!-- 3. JAVASCRIPT FUNCTIONALITY -->
+<script>
+  let slideIndex = 1;
+  let slideTimer;
+
+  showSlides(slideIndex);
+  startAutoSlide();
+
+  function changeSlide(n) {
+    clearInterval(slideTimer);
+    showSlides(slideIndex += n);
+    startAutoSlide();
+  }
+
+  function currentSlide(n) {
+    clearInterval(slideTimer);
+    showSlides(slideIndex = n);
+    startAutoSlide();
+  }
+
+  function showSlides(n) {
+    let slides = document.getElementsByClassName("gallery-slide");
+    let dots = document.getElementsByClassName("dot");
+
+    if (n > slides.length) { slideIndex = 1; }
+    if (n < 1) { slideIndex = slides.length; }
+
+    for (let i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+    }
+
+    for (let i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+    }
+
+    slides[slideIndex - 1].style.display = "block";
+    dots[slideIndex - 1].className += " active";
+  }
+
+  function startAutoSlide() {
+    slideTimer = setInterval(() => {
+      showSlides(slideIndex += 1);
+    }, 4000); // Changes image every 4 seconds
+  }
+</script>
+
+  <!-- 5. CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="section-container">
+      <h2 class="section-title">Contact Information</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>📍 Location</h3>
+          <p>Cheptul Market Center, Main Market Road</p>
+        </div>
+        <div class="contact-card">
+          <h3>⏰ Market Hours</h3>
+          <p>Main Market Days: Tue & Fri (6:00 AM – 6:00 PM)</p>
+          <p>Daily Stalls: Mon – Sat (7:00 AM – 5:30 PM)</p>
+        </div>
+        <div class="contact-card">
+          <h3>📞 Phone & Email</h3>
+          <p>Phone: +254 712 345 678</p>
+          <p>Email: info@cheptulmarket.co.ke</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. MESSAGE SECTION -->
+  <section id="message" class="message-section">
+    <div class="section-container">
+      <h2 class="section-title">Send Us a Message</h2>
+      <div class="message-container">
+        <form id="messageForm" class="message-form">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactDetail">Phone Number or Email</label>
+            <input type="text" id="contactDetail" placeholder="e.g. 0712 345 678 or name@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Message Topic</label>
+            <select id="subject">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Stall Reservation">Vendor Stall Reservation</option>
+              <option value="Bulk Purchase">Bulk Produce Purchase</option>
+              <option value="Feedback">Suggestion or Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="userMessage">Your Message</label>
+            <textarea id="userMessage" rows="5" placeholder="Write your message to Cheptul Market..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Submit Message</button>
+          <p id="statusMessage" class="status-text"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <p>&copy; 2026 Cheptul Market. Empowering Local Farmers & Community Trade.</p>
+  </footer>
+
+  <script>
+    document.getElementById('messageForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value;
+      const topic = document.getElementById('subject').value;
+      const status = document.getElementById('statusMessage');
+      status.textContent = `Thank you, ${name}! Your message about "${topic}" has been sent to Cheptul Market.`;
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

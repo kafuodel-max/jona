@@ -1,0 +1,431 @@
+/* =========================================
+   GLOBAL VARIABLES & RESET
+========================================= */
+:root {
+  --green-dark: #144519;
+  --green-main: #1b5e20;
+  --green-light: #e8f5e9;
+  --gold-main: #f59e0b;
+  --gold-hover: #d97706;
+  --text-dark: #1f2937;
+  --text-muted: #4b5563;
+  --bg-soft: #f4f7f5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+  background-color: var(--white);
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 5rem 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--green-main);
+  margin-bottom: 2.5rem;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 4px;
+  background-color: var(--gold-main);
+  margin: 0.6rem auto 0;
+  border-radius: 2px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.8rem;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-gold {
+  background-color: var(--gold-main);
+  color: var(--text-dark);
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-hover);
+  color: var(--white);
+}
+
+.btn-outline {
+  border: 2px solid var(--white);
+  color: var(--white);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--white);
+  color: var(--green-main);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+.main-header {
+  background-color: var(--green-dark);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--gold-main);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold-main);
+}
+
+/* =========================================
+   1. HOME SECTION CSS
+========================================= */
+.home-section {
+  height: 100vh;
+  background: linear-gradient(rgba(15, 48, 19, 0.78), rgba(15, 48, 19, 0.78)),
+              url('https://unsplash.com') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  padding: 4rem 1.5rem 0;
+}
+
+.home-content {
+  max-width: 750px;
+}
+
+.home-content h1 {
+  font-size: 3.3rem;
+  margin-bottom: 1rem;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  color: #e5e7eb;
+  margin-bottom: 2rem;
+}
+
+.home-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =========================================
+   2. ABOUT SECTION CSS
+========================================= */
+.about-section {
+  background-color: var(--white);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.about-details h3 {
+  font-size: 1.7rem;
+  color: var(--green-main);
+  margin-bottom: 1rem;
+}
+
+.about-details p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.about-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background-color: var(--green-light);
+  border-left: 4px solid var(--gold-main);
+  padding: 0.9rem 1.2rem;
+  border-radius: 6px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 1.2rem;
+  color: var(--green-dark);
+}
+
+.stat-card span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* =========================================
+   3. SERVICES SECTION CSS
+========================================= */
+.services-section {
+  background-color: var(--bg-soft);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.8rem;
+}
+
+.service-card {
+  background-color: var(--white);
+  padding: 2rem 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+  display: inline-block;
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.service-card h3 {
+  color: var(--green-main);
+  margin-bottom: 0.6rem;
+}
+
+.service-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   4. GALLERY SECTION CSS
+========================================= */
+.gallery-section {
+  background-color: var(--white);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: var(--green-main);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-caption {
+  color: var(--white);
+  text-align: center;
+  padding: 0.7rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   5. CONTACT SECTION CSS
+========================================= */
+.contact-section {
+  background-color: var(--bg-soft);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+}
+
+.contact-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 10px;
+  border-top: 4px solid var(--green-main);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.contact-card h3 {
+  color: var(--green-main);
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+}
+
+.contact-card p {
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================
+   6. MESSAGE SECTION CSS
+========================================= */
+.message-section {
+  background-color: var(--white);
+}
+
+.message-container {
+  max-width: 680px;
+  margin: auto;
+  background-color: var(--bg-soft);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--green-main);
+}
+
+.status-text {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--green-main);
+  text-align: center;
+}
+
+/* =========================================
+   FOOTER & RESPONSIVE DESIGN
+========================================= */
+.main-footer {
+  background-color: var(--green-dark);
+  color: #e5e7eb;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .message-container {
+    padding: 1.5rem;
+  }
+}
